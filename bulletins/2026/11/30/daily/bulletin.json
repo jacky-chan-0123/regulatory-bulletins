@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "draft_sha256": "af0ca4df01cdf90aedcf0b912743a891e9f6449bdc51b7d0f099d33ca9c465bb",
+  "findings": [
+    {
+      "authority": "Hong Kong Monetary Authority",
+      "authority_label": "commercial/risk recommendation",
+      "bulletin_date": "2026-11-30",
+      "deadline": "1 January 2027 (phased commencement); 1 July 2027 (specified liquidity/core-funding averaging change); 1 January 2028 (Part 4); 1 January 2032 (other Parts 5 and 6)",
+      "document_type": "supervisory circular",
+      "event_family": "Banking Legislation (Miscellaneous Amendments) Ordinance 2026",
+      "id": "item-20261127-hkma-brdr-3fe1cd903b",
+      "impact_areas": [
+        "banking-legislation",
+        "prudential-reporting",
+        "liquidity-risk",
+        "resolution-planning"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-11-27",
+      "products": [
+        "Treasury liquidity reporting",
+        "Banking returns",
+        "Resolution planning"
+      ],
+      "publisher": "Hong Kong Monetary Authority",
+      "publisher_id": "hong-kong-monetary-authority",
+      "publishers": [
+        {
+          "id": "hong-kong-monetary-authority",
+          "name": "Hong Kong Monetary Authority"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261127-10-EN",
+      "status": "current",
+      "summary": "HKMA's circular to all authorised institutions confirms that the Ordinance was enacted and gazetted on 27 November 2026. It sets phased commencements from 1 January 2027, with the specified liquidity and core-funding ratio averaging change from 1 July 2027.",
+      "title": "Banking Legislation (Miscellaneous Amendments) Ordinance 2026",
+      "topics": [
+        "consolidated-supervision",
+        "internal-controls",
+        "resolution-framework",
+        "supervisory-approach"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261127-hkma-brdr-3fe1cd903b"
+  ],
+  "mode": "daily",
+  "path": "bulletins/2026/11/30/daily/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 30 November 2026 (Daily)</u></b>\n\n<b><u>Executive Summary</u></b>\n\n  • 🔴 HKMA&#x27;s 27 November circular confirms that the Banking Legislation (Miscellaneous Amendments) Ordinance 2026 has been enacted. Phased commencements begin on 1 January 2027; the change to calendar-day averaging for the average liquidity maintenance and core funding ratios begins on 1 July 2027.\n\n<b><u>Hong Kong</u></b>\n\n\n\n<b>🔴 Banking Legislation (Miscellaneous Amendments) Ordinance 2026 🇭🇰</b>\n\n<b>Item ID:</b> item-20261127-hkma-brdr-3fe1cd903b\n<b>⏰ Deadline:</b> 1 January 2027 (Parts 2, 3, 7, 8 and 10; Part 4 on 1 January 2028; other Parts 5 and 6 provisions on 1 January 2032); 1 July 2027 for the specified liquidity/core-funding averaging change\n<b>Products:</b> Treasury liquidity reporting, Banking returns, Resolution planning\n\nHKMA states that the Banking Legislation (Miscellaneous Amendments) Bill 2026 was passed by the Legislative Council on 18 November, enacted as the Ordinance, and gazetted on 27 November 2026. The circular is addressed to all authorised institutions and sets phased commencement dates for the amendments. The switch from working-day to calendar-day averaging for the average liquidity maintenance and core funding ratios may affect Treasury data, reconciliation and control-testing dependencies from 1 July 2027. The operative provisions and entity or return applicability must be determined from the Ordinance; HKMA signals future SPM consultations and first-half-2027 nomenclatural updates that do not change policy or requirements.\n\n<b>Actions:</b>\n  • Immediate: map the Ordinance&#x27;s phased provisions against entity, group-structure, return and resolution-planning inventories; record the applicability decisions and evidence.\n  • Near-term: assess the 1 July 2027 ratio-averaging change across source data, calculation, reconciliation and control testing, then sequence reporting and policy updates to the applicable commencement dates.\n\nSource: <a href=\"https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261127-10-EN\">Banking Legislation (Miscellaneous Amendments) Ordinance 2026</a>\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\nNo qualifying SG, UK or global benchmark item was validated for this run.\n\n<b><u>Watch List</u></b>\n\n  • Monitor HKMA&#x27;s planned batched consultations on Supervisory Policy Manual revisions and its planned first-half-2027 nomenclatural updates to regulatory documents and banking returns. HKMA states that the nomenclatural updates will not change policy or requirements.\n\n<b><u>Coverage</u></b>\n\n  • customs-tdo — skipped (0): out-of-cadence for daily mode\n  • consumer-council — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy-search — skipped (0): out-of-cadence for daily mode\n  • interpol-financial-cyber — skipped (0): out-of-cadence for daily mode\n  • hkcert — skipped (0): out-of-cadence for daily mode\n  • sme-schemes — skipped (0): out-of-cadence for daily mode\n  • gba-official — skipped (0): out-of-cadence for daily mode\n  • gba-mainland-sweep — skipped (0): out-of-cadence for daily mode\n  • industry-bodies — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-pages — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-sweep — skipped (0): out-of-cadence for daily mode\n  • fca-benchmark — skipped (0): out-of-cadence for daily mode\n  • boe-benchmark — skipped (0): out-of-cadence for daily mode\n  • scam-fraud-cluster — disabled (0): disabled 2026-07-22 — CyberDefender and Scameter return HTTP 403 and remain blocked by Cloudflare in browser mode; search fallback found no current items. JFIU is reachable but its latest listed activity is from 2025.\n  • regulation-asia — disabled (0): Disabled at user request: the latest-news page is subscription-gated, making extraction unreliable, and recent results yielded no scoped HK/CN-GBA/SG/UK banking items.\n  • daily-exploratory-search — empty (0): Tavily plan completed successfully; 35 reviewed leads yielded no admissible in-window canonical candidate.\n  • hkma-circulars — empty (0): Verified RSS feed; no publication dated 2026-11-27 through 2026-11-29.\n  • hkma-guidelines — empty (0): Verified RSS feed; no publication dated 2026-11-27 through 2026-11-29.\n  • hkma-spm — empty (0): Verified RSS feed; no publication dated 2026-11-27 through 2026-11-29.\n  • hkma-consultations — empty (0): Verified RSS feed; no publication dated 2026-11-27 through 2026-11-29.\n  • hkma-press — ok (2): Verified RSS feed; two 27 November official Government Bond tender announcements retained with complete HKMA source chains.\n  • hkma-brdr — ok (1): Verified BRDR listing and canonical 27 November circular with complete four-node HKMA source chain.\n  • sfc-circulars — empty (0): Standard listing was a JavaScript shell; verified browser listing and circular API results showed the latest general circular was 20 November, with no 27–29 November publication.\n  • sfc-aml-circulars — empty (0): Standard listing was a JavaScript shell; verified browser listing and circular API results showed the latest AML/CFT circular was 26 November, with no 27–29 November publication.\n  • sfc-consultations — empty (0): Verified browser rendering of the configured consultation API listing; the most recent listed consultation/conclusion dates were earlier than 27 November.\n  • sfc-web — empty (0): Verified browser rendering of news, product-authorisation and suitability listings; news was last dated 26 November, product circulars 28 October and suitability had no entries; static SFC pages were undated/stale.\n  • pcpd — partial (0): All three configured listings returned EO_Bot_Ssid JavaScript challenge or access-restricted/HTTP 567 shells under the allowlisted verified rendered-browser fallback; no substantive publication-window review was possible.\n  • hk-enforcement-actions — partial (0): HKMA disciplinary-actions listing was verified and its latest action was 22 July 2025; the configured SFC enforcement listing returned a JavaScript shell under the standard profile, so no substantive SFC run-window review was possible.\n  • global-material-incidents-enforcement — empty (0): Verified FCA and OCC listings: OCC&#x27;s latest enforcement release was 24 November; FCA&#x27;s 27 November cyber-resilience speech was reviewed but did not itself announce a qualifying exceptionally material or precedent-setting event.\n  • mas-regulatory-announcements — empty (0): All configured MAS listings were recovered with the MAS-only verified fallback after standard maintenance shells; SGPC&#x27;s MAS listing and the MAS pages showed no 27–29 November publication (latest SGPC item 26 November).\n  • fstb — empty (0): Verified all four configured FSTB listings; the sole 27 November press release concerned HKICPA Council lay-member appointments and did not meet the banking/control materiality gate; other listed financial-services updates were no later than 25 November.\n  • legco — partial (0): Both configured LegCo URLs failed normal TLS certificate verification; the allowlisted rendered-browser fallback was unavailable because Playwright is not installed, so bill-progress review could not be completed.\n  • hk-banks-news — empty (0): Verified all configured bank listings and Hang Seng&#x27;s current-year official XML fallback; no bank listing had a 27–29 November publication (Hang Seng&#x27;s latest XML release was 29 October).\n  • lexology — partial (0): Verified popular-listing retrieval; five banking/regulatory candidates returned HTTP 403 and the verified browser encountered a Cloudflare verification page, so exact publisher dates and canonical evidence could not be established.",
+  "rendered_sha256": "9dfe851f9b11dde03f2e04b0f0a451760223b4d2793b08e5d23ff347c841d993",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 30 November 2026 (Daily)"
+}

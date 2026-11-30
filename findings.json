@@ -1,5 +1,47 @@
 [
   {
+    "authority": "Hong Kong Monetary Authority",
+    "authority_label": "commercial/risk recommendation",
+    "bulletin_date": "2026-11-30",
+    "bulletin_path": "bulletins/2026/11/30/daily/",
+    "deadline": "1 January 2027 (phased commencement); 1 July 2027 (specified liquidity/core-funding averaging change); 1 January 2028 (Part 4); 1 January 2032 (other Parts 5 and 6)",
+    "document_type": "supervisory circular",
+    "event_family": "Banking Legislation (Miscellaneous Amendments) Ordinance 2026",
+    "id": "item-20261127-hkma-brdr-3fe1cd903b",
+    "impact_areas": [
+      "banking-legislation",
+      "prudential-reporting",
+      "liquidity-risk",
+      "resolution-planning"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-11-27",
+    "products": [
+      "Treasury liquidity reporting",
+      "Banking returns",
+      "Resolution planning"
+    ],
+    "publisher": "Hong Kong Monetary Authority",
+    "publisher_id": "hong-kong-monetary-authority",
+    "publishers": [
+      {
+        "id": "hkma",
+        "name": "Hong Kong Monetary Authority"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261127-10-EN",
+    "status": "current",
+    "summary": "HKMA's circular to all authorised institutions confirms that the Ordinance was enacted and gazetted on 27 November 2026. It sets phased commencements from 1 January 2027, with the specified liquidity and core-funding ratio averaging change from 1 July 2027.",
+    "title": "Banking Legislation (Miscellaneous Amendments) Ordinance 2026",
+    "topics": [
+      "consolidated-supervision",
+      "internal-controls",
+      "resolution-framework",
+      "supervisory-approach"
+    ]
+  },
+  {
     "authority": "Financial Services and the Treasury Bureau and Securities and Futures Commission, Hong Kong SAR Government",
     "authority_label": "required",
     "bulletin_date": "2026-11-27",
