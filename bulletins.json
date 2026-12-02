@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-02",
+    "draft_sha256": "8527a81b6212775e205500b6d2f2f9ff99f944557a1374932ccbbeb5f590f2e4",
+    "item_ids": [
+      "item-20261201-global-material-incidents-enforcement-fca-danger-waiting-certainty"
+    ],
+    "mode": "daily",
+    "path": "bulletins/2026/12/02/daily/",
+    "rendered_sha256": "99f7a25affad864bb813fbef91e50697bbea52e10bc7893f8486c1db8d12b5d1",
+    "schema_version": 2,
+    "title": "Regulatory Bulletin — 2 December 2026 (Daily)"
+  },
+  {
     "date": "2026-11-30",
     "draft_sha256": "af0ca4df01cdf90aedcf0b912743a891e9f6449bdc51b7d0f099d33ca9c465bb",
     "item_ids": [

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "draft_sha256": "8527a81b6212775e205500b6d2f2f9ff99f944557a1374932ccbbeb5f590f2e4",
+  "findings": [
+    {
+      "authority": "Financial Conduct Authority",
+      "authority_label": "commercial/risk recommendation",
+      "bulletin_date": "2026-12-02",
+      "deadline": "No source deadline stated",
+      "document_type": "speech",
+      "event_family": "fca-operational-resilience-speech-2026-12-01",
+      "id": "item-20261201-global-material-incidents-enforcement-fca-danger-waiting-certainty",
+      "impact_areas": [
+        "operational resilience",
+        "third-party dependency management",
+        "cyber resilience"
+      ],
+      "jurisdiction": "UK",
+      "official_published": "2026-12-01",
+      "products": [
+        "Payments",
+        "Digital banking"
+      ],
+      "publisher": "Financial Conduct Authority",
+      "publisher_id": "fca",
+      "publishers": [
+        {
+          "id": "fca",
+          "name": "Financial Conduct Authority"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
+      "status": "current",
+      "summary": "The FCA’s 1 December 2026 drafted speech reports that a November operational-resilience review found some firms uncertain that essential services would withstand severe disruption, with supplier dependencies or preparations untested. It identifies payment disruption, card declines and technology-provider outages as potential consequences, and says new UK incident and third-party reporting rules take effect next year without an exact date.",
+      "title": "The danger of waiting for certainty",
+      "topics": [
+        "operational-resilience",
+        "third-party-risk",
+        "cyber-resilience"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261201-global-material-incidents-enforcement-fca-danger-waiting-certainty"
+  ],
+  "mode": "daily",
+  "path": "bulletins/2026/12/02/daily/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 2 December 2026 (Daily)</u></b>\n\n<b><u>Executive Summary</u></b>\n\n  • A UK FCA speech signals concern that untested supplier dependencies and recovery preparations can leave essential services vulnerable during severe disruption. For comparable Hong Kong payment and digital services, the commercial risk is customer disruption and incomplete end-to-end recovery evidence—not a new Hong Kong requirement.\n\n<b><u>HK Regulatory Developments</u></b>\n\nNo validated Hong Kong regulatory developments in this restricted rework set.\n\n<b><u>Mainland/GBA Regulatory Developments</u></b>\n\nNo validated Mainland/GBA regulatory developments in this restricted rework set.\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\n\n<b>🟡 The danger of waiting for certainty 🇬🇧</b>\n<b>Item ID:</b> item-20261201-global-material-incidents-enforcement-fca-danger-waiting-certainty\n<b>⏰ Deadline:</b> No source deadline stated\n<b>Products:</b> Payments, Digital banking\n\nThe FCA’s 1 December drafted speech reports that its November operational-resilience review found some firms could not be sure essential services would withstand severe disruption, with supplier dependencies or preparations untested. It identifies payment disruption, card declines and technology-provider outages as potential customer consequences, and says more than 40% of cyber incidents reported to the FCA in 2025 involved a third party. The FCA says new UK incident and third-party reporting rules will take effect next year, but gives no exact date in the speech. This is a UK supervisory signal, not a Hong Kong requirement or evidence of a Hong Kong control gap; comparable payment and digital services may warrant management attention to dependencies and recovery testing.\n\nSource: <a href=\"https://www.fca.org.uk/news/speeches/danger-waiting-certainty\">The danger of waiting for certainty</a>\n\n<b><u>Watch List</u></b>\n\n  • Monitor publication of the operative UK incident and third-party reporting rules: the speech says they take effect next year but does not state their exact commencement date or requirements.\n\n<b><u>Coverage</u></b>\n\n  • customs-tdo — skipped (0): Out of cadence for daily mode\n  • consumer-council — skipped (0): Out of cadence for daily mode\n  • imf-wbg-international-policy — skipped (0): Out of cadence for daily mode\n  • imf-wbg-international-policy-search — skipped (0): Out of cadence for daily mode\n  • interpol-financial-cyber — skipped (0): Out of cadence for daily mode\n  • hkcert — skipped (0): Out of cadence for daily mode\n  • sme-schemes — skipped (0): Out of cadence for daily mode\n  • gba-official — skipped (0): Out of cadence for daily mode\n  • gba-mainland-sweep — skipped (0): Out of cadence for daily mode\n  • industry-bodies — skipped (0): Out of cadence for daily mode\n  • lawfirm-big4-pages — skipped (0): Out of cadence for daily mode\n  • lawfirm-big4-sweep — skipped (0): Out of cadence for daily mode\n  • fca-benchmark — skipped (0): Out of cadence for daily mode\n  • boe-benchmark — skipped (0): Out of cadence for daily mode\n  • scam-fraud-cluster — disabled (0): Disabled after persistent blocked sources; search fallback found no current items\n  • regulation-asia — disabled (0): Disabled at user request; subscription-gated listing was unreliable\n  • daily-exploratory-search — empty (0): All seven persisted queries succeeded; no admissible in-window candidate\n  • hkma-circulars — empty (0): Verified RSS had no 1 December 2026 publication\n  • hkma-guidelines — empty (0): Verified RSS had no 1 December 2026 publication\n  • hkma-spm — empty (0): Verified RSS had no 1 December 2026 publication\n  • hkma-consultations — empty (0): Verified RSS had no 1 December 2026 publication\n  • hkma-press — ok (2): Verified RSS yielded two publications with canonical evidence and source chains\n  • hkma-brdr — empty (0): Verified listing had no 1 December 2026 document\n  • sfc-circulars — empty (0): Official API fallback had no 1 December 2026 circular\n  • sfc-aml-circulars — empty (0): Official API fallback had no 1 December 2026 AML circular\n  • sfc-consultations — empty (0): Official API returned no 1 December 2026 consultation or conclusion\n  • sfc-web — partial (0): Three listings were semantic shells; news API speech route remained inaccessible\n  • pcpd — partial (0): Listings and rendered-browser fallback were access-restricted shells\n  • hk-enforcement-actions — partial (0): SFC listing was a semantic shell; no zero-results claim\n  • global-material-incidents-enforcement — ok (1): FCA listing yielded one in-window primary speech; OCC had no newer related issuance\n  • mas-regulatory-announcements — partial (0): Landing pages lacked substantive dated inventories; SGPC had no 1 December result\n  • fstb — empty (0): Verified listings had no 1 December 2026 publication\n  • legco — partial (0): Listings failed TLS verification and browser fallback was unavailable\n  • hk-banks-news — partial (0): Several listings had no publication, but Hang Seng HTML and DBS inventories were incomplete\n  • lexology — partial (0): Candidate dates were unverified and canonical page access was blocked",
+  "rendered_sha256": "99f7a25affad864bb813fbef91e50697bbea52e10bc7893f8486c1db8d12b5d1",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 2 December 2026 (Daily)"
+}

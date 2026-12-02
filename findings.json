@@ -1,5 +1,44 @@
 [
   {
+    "authority": "Financial Conduct Authority",
+    "authority_label": "commercial/risk recommendation",
+    "bulletin_date": "2026-12-02",
+    "bulletin_path": "bulletins/2026/12/02/daily/",
+    "deadline": "No source deadline stated",
+    "document_type": "speech",
+    "event_family": "fca-operational-resilience-speech-2026-12-01",
+    "id": "item-20261201-global-material-incidents-enforcement-fca-danger-waiting-certainty",
+    "impact_areas": [
+      "operational resilience",
+      "third-party dependency management",
+      "cyber resilience"
+    ],
+    "jurisdiction": "UK",
+    "official_published": "2026-12-01",
+    "products": [
+      "Payments",
+      "Digital banking"
+    ],
+    "publisher": "Financial Conduct Authority",
+    "publisher_id": "fca",
+    "publishers": [
+      {
+        "id": "fca",
+        "name": "Financial Conduct Authority"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
+    "status": "current",
+    "summary": "The FCA’s 1 December 2026 drafted speech reports that a November operational-resilience review found some firms uncertain that essential services would withstand severe disruption, with supplier dependencies or preparations untested. It identifies payment disruption, card declines and technology-provider outages as potential consequences, and says new UK incident and third-party reporting rules take effect next year without an exact date.",
+    "title": "The danger of waiting for certainty",
+    "topics": [
+      "operational-resilience",
+      "third-party-risk",
+      "cyber-resilience"
+    ]
+  },
+  {
     "authority": "Hong Kong Monetary Authority",
     "authority_label": "commercial/risk recommendation",
     "bulletin_date": "2026-11-30",
