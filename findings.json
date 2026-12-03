@@ -1,5 +1,89 @@
 [
   {
+    "authority": "Financial Services and the Treasury Bureau",
+    "authority_label": "supervisory expectation",
+    "bulletin_date": "2026-12-03",
+    "bulletin_path": "bulletins/2026/12/03/daily/",
+    "deadline": "No source deadline stated",
+    "document_type": "Legislative Council written reply",
+    "event_family": "FINEST-information-sharing-and-account-restrictions",
+    "id": "item-20261202-fstb-f7cb976c7e",
+    "impact_areas": [
+      "AML/CFT",
+      "fraud-controls",
+      "customer-treatment",
+      "data-accuracy"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-02",
+    "products": [
+      "deposit",
+      "payment",
+      "digital"
+    ],
+    "publisher": "Hong Kong Government",
+    "publisher_id": "hong-kong-government",
+    "publishers": [
+      {
+        "id": "hong-kong-government",
+        "name": "Government of the Hong Kong Special Administrative Region"
+      }
+    ],
+    "source_role": "government_or_court",
+    "source_url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200217.htm",
+    "status": "current",
+    "summary": "FSTB reported rising complaints about account restrictions and closures, full retail-bank participation in FINEST, and existing duties to correct inaccurate shared information. The reply restates HKMA expectations on communication and monitoring accuracy; it does not announce a new rule, deadline or mandated analytics arrangement.",
+    "title": "LCQ13: Mechanism on freezing accounts by banks",
+    "topics": [
+      "account-restrictions",
+      "finest",
+      "information-sharing",
+      "data-accuracy",
+      "customer-treatment"
+    ]
+  },
+  {
+    "authority": "Financial Services and the Treasury Bureau",
+    "authority_label": "open interpretation",
+    "bulletin_date": "2026-12-03",
+    "bulletin_path": "bulletins/2026/12/03/daily/",
+    "deadline": "No source deadline stated",
+    "document_type": "Legislative Council second-reading speech",
+    "event_family": "virtual-asset-services-legislation-amendment-bill-2026",
+    "id": "item-20261202-fstb-75a5985a8a",
+    "impact_areas": [
+      "virtual-asset-licensing",
+      "AML/CFT",
+      "product-governance",
+      "regulatory-change"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-02",
+    "products": [
+      "investment",
+      "digital"
+    ],
+    "publisher": "Hong Kong Government",
+    "publisher_id": "hong-kong-government",
+    "publishers": [
+      {
+        "id": "hong-kong-government",
+        "name": "Government of the Hong Kong Special Administrative Region"
+      }
+    ],
+    "source_role": "government_or_court",
+    "source_url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200402.htm",
+    "status": "current",
+    "summary": "FSTB's second-reading speech describes a proposed SFC licensing or registration route for virtual-asset dealing, custody, advisory and management services, including services offered by banks and SVF licensees. The Bill is not stated to be enacted, and no effective date, transition period or final standards are stated.",
+    "title": "Virtual Asset Services Legislation (Amendment) Bill 2026 — Second Reading speech",
+    "topics": [
+      "virtual-assets",
+      "licensing",
+      "custody",
+      "financial-services-legislation"
+    ]
+  },
+  {
     "authority": "Financial Conduct Authority",
     "authority_label": "commercial/risk recommendation",
     "bulletin_date": "2026-12-02",

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-03",
+  "draft_sha256": "9865c7fa1cf948f1690341549fc9c33566f74d81196547547c84dbeb54d6ce6d",
+  "findings": [
+    {
+      "authority": "Financial Services and the Treasury Bureau",
+      "authority_label": "supervisory expectation",
+      "bulletin_date": "2026-12-03",
+      "deadline": "No source deadline stated",
+      "document_type": "Legislative Council written reply",
+      "event_family": "FINEST-information-sharing-and-account-restrictions",
+      "id": "item-20261202-fstb-f7cb976c7e",
+      "impact_areas": [
+        "AML/CFT",
+        "fraud-controls",
+        "customer-treatment",
+        "data-accuracy"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-12-02",
+      "products": [
+        "deposit",
+        "payment",
+        "digital"
+      ],
+      "publisher": "Hong Kong Government",
+      "publisher_id": "hong-kong-government",
+      "publishers": [
+        {
+          "id": "hong-kong-government",
+          "name": "Hong Kong Government"
+        }
+      ],
+      "source_role": "government_or_court",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200217.htm",
+      "status": "current",
+      "summary": "FSTB reported rising complaints about account restrictions and closures, full retail-bank participation in FINEST, and existing duties to correct inaccurate shared information. The reply restates HKMA expectations on communication and monitoring accuracy; it does not announce a new rule, deadline or mandated analytics arrangement.",
+      "title": "LCQ13: Mechanism on freezing accounts by banks",
+      "topics": [
+        "account-restrictions",
+        "finest",
+        "information-sharing",
+        "data-accuracy",
+        "customer-treatment"
+      ]
+    },
+    {
+      "authority": "Financial Services and the Treasury Bureau",
+      "authority_label": "open interpretation",
+      "bulletin_date": "2026-12-03",
+      "deadline": "No source deadline stated",
+      "document_type": "Legislative Council second-reading speech",
+      "event_family": "virtual-asset-services-legislation-amendment-bill-2026",
+      "id": "item-20261202-fstb-75a5985a8a",
+      "impact_areas": [
+        "virtual-asset-licensing",
+        "AML/CFT",
+        "product-governance",
+        "regulatory-change"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-12-02",
+      "products": [
+        "investment",
+        "digital"
+      ],
+      "publisher": "Hong Kong Government",
+      "publisher_id": "hong-kong-government",
+      "publishers": [
+        {
+          "id": "hong-kong-government",
+          "name": "Hong Kong Government"
+        }
+      ],
+      "source_role": "government_or_court",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200402.htm",
+      "status": "current",
+      "summary": "FSTB's second-reading speech describes a proposed SFC licensing or registration route for virtual-asset dealing, custody, advisory and management services, including services offered by banks and SVF licensees. The Bill is not stated to be enacted, and no effective date, transition period or final standards are stated.",
+      "title": "Virtual Asset Services Legislation (Amendment) Bill 2026 — Second Reading speech",
+      "topics": [
+        "virtual-assets",
+        "licensing",
+        "custody",
+        "financial-services-legislation"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261202-fstb-75a5985a8a",
+    "item-20261202-fstb-f7cb976c7e"
+  ],
+  "mode": "daily",
+  "path": "bulletins/2026/12/03/daily/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 3 December 2026 (Daily)</u></b>\n\n<b><u>Executive Summary</u></b>\n\n  • 🟡 <b>Account restrictions and FINEST:</b> Existing statutory correction duties and HKMA expectations on accuracy, monitoring and customer communication remain central as reported complaints rose; no new rule or deadline was announced.\n  • 🟡 <b>Virtual-asset services Bill:</b> The Government’s second-reading speech confirms a proposed SFC licensing or registration route for in-scope services, including services offered by banks and SVF licensees; it is not yet a current obligation.\n\n<b><u>Hong Kong</u></b>\n\n\n<b>🟡 Account restrictions and FINEST information sharing 🇭🇰</b>\n<b>Item ID:</b> item-20261202-fstb-f7cb976c7e\n<b>⏰ Deadline:</b> No source deadline stated\n<b>Products:</b> Deposits, Payments, Digital banking\n\nThe Financial Services and the Treasury Bureau (FSTB) reported that HKMA received 1,548 complaints about account restriction or closure to the end of October 2026, after 992 in 2024 and 1,339 in 2025. It said all 28 retail banks participate in FINEST, covering more than 90% of Hong Kong bank accounts, and reported average third-quarter 2026 sharing of about 1,800 reports a month. The reply restates that a disclosing bank that becomes aware shared information is inaccurate must correct it as soon as reasonably practicable under Banking Ordinance section 68AAE, while HKMA urges better customer communication and more accurate monitoring. This is supervisory context and an existing statutory duty, not a new requirement, deadline or mandated cross-bank analytics arrangement.\n\nSource: <a href=\"https://www.info.gov.hk/gia/general/202612/02/P2026120200217.htm\">LCQ13: Mechanism on freezing accounts by banks</a>\n\n\n<b>🟡 Virtual-asset services legislation Bill — second reading 🇭🇰</b>\n<b>Item ID:</b> item-20261202-fstb-75a5985a8a\n<b>⏰ Deadline:</b> No source deadline stated\n<b>Products:</b> Investments, Digital services\n\nFSTB’s second-reading speech says the Virtual Asset Services Legislation (Amendment) Bill 2026 proposes to amend the AMLO so that persons conducting virtual-asset dealing, custody, advisory or management business in Hong Kong would need SFC licensing or registration. Under the proposal, HKMA-regulated banks and stored-value-facility licensees intending to provide those services would need SFC registration, with HKMA supervising registered banks and SVF licensees and the SFC setting standards. The Government says it will allow time for market participants to adjust and set a suitable effective date, but the speech states no enacted outcome, commencement date, transition period or final standards. Affected providers may therefore need to assess service scope, entity and custody/key-control models while monitoring the Bill; this is preparation for a proposal rather than a current obligation.\n\nSource: <a href=\"https://www.info.gov.hk/gia/general/202612/02/P2026120200402.htm\">Virtual Asset Services Legislation (Amendment) Bill 2026 — Second Reading speech</a>\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\nNo validated benchmark items in this run.\n\n<b><u>Watch List</u></b>\n\n  • Monitor whether the Virtual Asset Services Legislation (Amendment) Bill 2026 is enacted and whether commencement, transition arrangements, standards or registration conditions are published.\n  • Monitor whether HKMA or HKPF publish further guidance on cross-bank analysis, including its legal scope, governance and customer safeguards.\n\n<b><u>Coverage</u></b>\n\n  • customs-tdo — skipped (0): out-of-cadence for daily mode\n  • consumer-council — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy-search — skipped (0): out-of-cadence for daily mode\n  • interpol-financial-cyber — skipped (0): out-of-cadence for daily mode\n  • hkcert — skipped (0): out-of-cadence for daily mode\n  • sme-schemes — skipped (0): out-of-cadence for daily mode\n  • gba-official — skipped (0): out-of-cadence for daily mode\n  • gba-mainland-sweep — skipped (0): out-of-cadence for daily mode\n  • industry-bodies — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-pages — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-sweep — skipped (0): out-of-cadence for daily mode\n  • fca-benchmark — skipped (0): out-of-cadence for daily mode\n  • boe-benchmark — skipped (0): out-of-cadence for daily mode\n  • scam-fraud-cluster — disabled (0): disabled; configured sources remain inaccessible and search found no current items\n  • regulation-asia — disabled (0): disabled at user request because the latest-news page is subscription-gated\n  • daily-exploratory-search — partial (0): Tavily plan completed; query-05 had a Yahoo semantic error shell and query-07 returned 403\n  • hkma-circulars — empty (0): verified RSS feed; no 2026-12-02 publication\n  • hkma-guidelines — empty (0): verified RSS feed; no 2026-12-02 publication\n  • hkma-spm — empty (0): verified RSS feed; no 2026-12-02 publication\n  • hkma-consultations — empty (0): verified RSS feed; no 2026-12-02 publication\n  • hkma-press — ok (3): verified RSS feed; three 2026-12-02 publications collected and source chains complete\n  • hkma-brdr — empty (0): verified TLS listing; newest document was outside 2026-12-02\n  • sfc-circulars — empty (0): verified API and rendered listings; the sole in-window circular was counted under sfc-aml-circulars\n  • sfc-aml-circulars — ok (1): verified canonical circular and API PDF attachment collected\n  • sfc-consultations — empty (0): verified configured consultation API; no in-window paper or conclusion\n  • sfc-web — empty (0): verified configured pages; sole in-window release duplicated a current-run HKMA item\n  • pcpd — partial (0): configured pages returned JavaScript shells and verified browser fallback was access-restricted\n  • hk-enforcement-actions — partial (0): HKMA index was empty; SFC enforcement listing could not be substantively checked\n  • global-material-incidents-enforcement — empty (0): verified FCA and OCC listings; no exceptional in-window bank-control event\n  • mas-regulatory-announcements — empty (0): verified MAS listings; no official publication dated 2026-12-02\n  • fstb — ok (3): verified FSTB listings and canonical Government Information Services pages; three in-window publications collected\n  • legco — empty (0): verified Chrome fallback recovered listings; no independently dated in-window financial-services bill progress\n  • hk-banks-news — empty (0): verified configured bank listings and Hang Seng XML fallback; no in-window publication\n  • lexology — partial (0): relevant linked articles were inaccessible and no publisher-controlled date or canonical primary evidence was recovered",
+  "rendered_sha256": "917bc314bb11ae4b7755a10ffb046d9739ce014e8e241d197c700ff62513b433",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 3 December 2026 (Daily)"
+}
