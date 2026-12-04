@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-04",
+    "draft_sha256": "c7423e10a0fa526a1cf9c91474e3e30e215a203adcefde86c3f8b07117f1092e",
+    "item_ids": [
+      "item-20261203-daily-exploratory-search-5183c8f5f4",
+      "item-20261203-sfc-circulars-26EC82"
+    ],
+    "mode": "daily",
+    "path": "bulletins/2026/12/04/daily/",
+    "rendered_sha256": "3e8f9490748d605257fb8e6e1bf79319e3bf9c97e60dc4848b78df635575c821",
+    "schema_version": 2,
+    "title": "Regulatory Bulletin — 4 December 2026 (Daily)"
+  },
+  {
     "date": "2026-12-03",
     "draft_sha256": "9865c7fa1cf948f1690341549fc9c33566f74d81196547547c84dbeb54d6ce6d",
     "item_ids": [
