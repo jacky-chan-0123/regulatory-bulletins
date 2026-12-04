@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-04",
+    "draft_sha256": "179264bd76924aef1bcee7246a2616ee148a07b7a17780c6f420704d12a19f20",
+    "item_ids": [
+      "item-20261130-fstb-e473588bb7",
+      "item-20261202-fca-benchmark-2c937eb232",
+      "item-20261204-sfc-circulars-26ec83"
+    ],
+    "mode": "weekly",
+    "path": "bulletins/2026/12/04/weekly/",
+    "rendered_sha256": "cad65148d2e36da2764acff07ac06962e6036b9cfc4f466130296ff084968699",
+    "schema_version": 2,
+    "title": "Regulatory Bulletin — 4 December 2026 (Weekly)"
+  },
+  {
+    "date": "2026-12-04",
     "draft_sha256": "c7423e10a0fa526a1cf9c91474e3e30e215a203adcefde86c3f8b07117f1092e",
     "item_ids": [
       "item-20261203-daily-exploratory-search-5183c8f5f4",

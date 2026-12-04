@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-04",
+  "draft_sha256": "179264bd76924aef1bcee7246a2616ee148a07b7a17780c6f420704d12a19f20",
+  "findings": [
+    {
+      "authority": "Securities and Futures Commission and Hong Kong Monetary Authority",
+      "authority_label": "supervisory expectation",
+      "bulletin_date": "2026-12-04",
+      "deadline": "15 January 2027 (Part A); 19 February 2027 (Parts A and B); 5 March 2027 (Parts A, B and C)",
+      "document_type": "Joint supervisory survey circular",
+      "event_family": "sfc-hkma-joint-product-survey-2026",
+      "id": "item-20261204-sfc-circulars-26ec83",
+      "impact_areas": [
+        "supervisory reporting",
+        "investment-product sales",
+        "suitability and conduct data",
+        "regulatory operations"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-12-04",
+      "products": [
+        "Investment"
+      ],
+      "publisher": "Securities and Futures Commission",
+      "publisher_id": "securities-and-futures-commission",
+      "publishers": [
+        {
+          "id": "securities-and-futures-commission",
+          "name": "Securities and Futures Commission"
+        },
+        {
+          "id": "hong-kong-monetary-authority",
+          "name": "Hong Kong Monetary Authority"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+      "status": "current",
+      "summary": "The SFC and HKMA launched the annual survey for Type 1 and/or Type 4 licensed corporations and registered institutions selling non-exchange-traded investment products to in-scope clients during 2026. Part A applies to all Reporting Intermediaries, with Parts B and C conditional on sales activity and stated transaction thresholds.",
+      "title": "SFC and HKMA joint product survey 2026",
+      "topics": [
+        "supervisory-reporting",
+        "investment-products",
+        "product-survey"
+      ]
+    },
+    {
+      "authority": "Financial Services and the Treasury Bureau",
+      "authority_label": "open interpretation",
+      "bulletin_date": "2026-12-04",
+      "deadline": "29 January 2027 (consultation comments); legislative bill targeted for 2027, with progressive implementation tentatively from around mid-2028",
+      "document_type": "Public consultation",
+      "event_family": "beneficial-ownership-transparency-consultation-2026",
+      "id": "item-20261130-fstb-e473588bb7",
+      "impact_areas": [
+        "AML/CFT",
+        "beneficial-ownership due diligence",
+        "product and client onboarding",
+        "regulatory change management"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-11-30",
+      "products": [
+        "SME onboarding",
+        "Investment"
+      ],
+      "publisher": "Financial Services and the Treasury Bureau",
+      "publisher_id": "financial-services-and-the-treasury-bureau",
+      "publishers": [
+        {
+          "id": "financial-services-and-the-treasury-bureau",
+          "name": "Financial Services and the Treasury Bureau"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000345.htm",
+      "status": "current",
+      "summary": "FSTB is consulting on legislative proposals to extend beneficial-ownership transparency for companies and express trusts, including significant-controllers-register changes and trust record-keeping. The proposals are not current bank obligations; comments close on 29 January 2027.",
+      "title": "Consultation on enhancing beneficial ownership transparency of companies and express trusts",
+      "topics": [
+        "beneficial-ownership",
+        "aml-cft",
+        "company-transparency",
+        "express-trusts"
+      ]
+    },
+    {
+      "authority": "Financial Conduct Authority",
+      "authority_label": "commercial/risk recommendation",
+      "bulletin_date": "2026-12-04",
+      "deadline": "2 June 2027 (main UK rules); 2 December 2026 (AIF-manager commission-rebate clarification)",
+      "document_type": "FCA policy statement",
+      "event_family": "fca-pensions-investment-advice-simplification-ps26-27",
+      "id": "item-20261202-fca-benchmark-2c937eb232",
+      "impact_areas": [
+        "investment suitability",
+        "customer conduct",
+        "advice service design",
+        "overseas regulatory benchmark"
+      ],
+      "jurisdiction": "UK",
+      "official_published": "2026-12-02",
+      "products": [
+        "Investment"
+      ],
+      "publisher": "Financial Conduct Authority",
+      "publisher_id": "financial-conduct-authority",
+      "publishers": [
+        {
+          "id": "financial-conduct-authority",
+          "name": "Financial Conduct Authority"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://www.fca.org.uk/publications/policy-statements/ps26-27-simplifying-pensions-and-investment-advice-rules",
+      "status": "current",
+      "summary": "The FCA issued final UK COBS 9 and 9A suitability and ongoing-advice changes for limited-scope and tiered ongoing advice. The main changes take effect on 2 June 2027; this is a UK benchmark and does not establish a Hong Kong requirement.",
+      "title": "PS26/27: Simplifying the pensions and investment advice rules",
+      "topics": [
+        "investment-advice",
+        "pensions",
+        "suitability",
+        "overseas-benchmark"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261130-fstb-e473588bb7",
+    "item-20261202-fca-benchmark-2c937eb232",
+    "item-20261204-sfc-circulars-26ec83"
+  ],
+  "mode": "weekly",
+  "path": "bulletins/2026/12/04/weekly/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 4 December 2026 (Weekly)</u></b>\n\n<b><u>Executive Summary</u></b>\n\n  • <b>SFC/HKMA product survey:</b> In-scope investment intermediaries face January–March 2027 WINGS submissions; timely scope, sales-data and threshold reconciliation are the immediate operational priorities.\n  • <b>Beneficial-ownership consultation:</b> FSTB proposes changes that may reshape future corporate and trust onboarding data dependencies, but no new bank requirement has been made.\n  • <b>UK advice benchmark:</b> FCA final rules provide a conduct-design reference for any planned segmented or ongoing-advice proposition; they do not establish Hong Kong requirements.\n\n<b><u>Hong Kong</u></b>\n\n\n<b>🟡 SFC and HKMA joint product survey 2026 🇭🇰</b>\n<b>Item ID:</b> item-20261204-sfc-circulars-26ec83\n<b>⏰ Deadline:</b> 15 January 2027 (Part A); 19 February 2027 (Parts A and B); 5 March 2027 (Parts A, B and C)\n<b>Products:</b> Non-exchange-traded investments\n\nThe SFC and HKMA have launched the annual survey for Type 1 and/or Type 4 licensed corporations and registered institutions that sold non-exchange-traded investment products to in-scope clients during 2026. All Reporting Intermediaries should submit Part A; Part B applies where reportable sales occurred, while Part C also applies at stated transaction thresholds of HK$1 billion for licensed corporations and HK$30 billion for registered institutions. The 2026 questionnaire collects additional selling-activity information and is available with instructions through WINGS. In-scope businesses need reliable product, client-classification, transaction and issuer data, plus WINGS access, reconciliation and management sign-off to support complete submissions.\n\nSource: <a href=\"https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83\">SFC and HKMA joint product survey 2026</a>\n\n\n<b>🟡 Consultation on enhancing beneficial ownership transparency of companies and express trusts 🇭🇰</b>\n<b>Item ID:</b> item-20261130-fstb-e473588bb7\n<b>⏰ Deadline:</b> 29 January 2027 (consultation comments); legislative bill targeted for 2027, with progressive implementation tentatively from around mid-2028\n<b>Products:</b> SME onboarding, Wealth management\n\nFSTB is consulting on legislative proposals to extend beneficial-ownership transparency for companies and express trusts. The proposals include extending significant-controllers-register requirements to registered non-Hong Kong companies, reporting specified beneficial-ownership and nominee information to the Companies Registry, and record-keeping by trustees of Hong Kong-nexus express trusts. This is a consultation rather than a current bank obligation, and the final scope, exemptions, registry access and transition remain unsettled. Corporate and trust onboarding may face future customer-data, beneficial-owner verification and registry-dependency changes, so the consultation outcome warrants monitored change-management assessment.\n\nSource: <a href=\"https://www.info.gov.hk/gia/general/202611/30/P2026113000345.htm\">Government launches public consultation on enhancing beneficial ownership transparency of company and express trust</a>\n\n<b><u>Mainland/GBA</u></b>\n\nNo material current-run items.\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\n\n<b>🟡 PS26/27: Simplifying the pensions and investment advice rules 🇬🇧</b>\n<b>Item ID:</b> item-20261202-fca-benchmark-2c937eb232\n<b>⏰ Deadline:</b> 2 June 2027 (main UK rules); 2 December 2026 (AIF-manager commission-rebate clarification)\n<b>Products:</b> Investment advice, Pensions\n\nThe FCA has issued final UK COBS 9 and 9A suitability and ongoing-advice changes to support limited-scope and tiered ongoing advice. The main changes take effect on 2 June 2027, while the clarification allowing platforms to rebate alternative-investment-fund-manager commission took effect on 2 December 2026. The FCA states that advice must remain suitable, clearly explained and in customers’ interests. This is a UK benchmark, not a Hong Kong requirement; any local service redesign would need assessment against the applicable SFC/HKMA perimeter, suitability duties and customer communications.\n\nSource: <a href=\"https://www.fca.org.uk/publications/policy-statements/ps26-27-simplifying-pensions-and-investment-advice-rules\">PS26/27: Simplifying the pensions and investment advice rules</a>\n\n<b><u>Watch List</u></b>\n\n  • Monitor FSTB’s consultation outcome, including any final legislative scope, transition and information-access model for company and express-trust transparency.\n  • Monitor the SFC/HKMA survey questionnaire and WINGS guidance for the additional selling-activity fields relevant to each Reporting Intermediary.\n  • Monitor FCA limited-scope-advice case studies expected before the UK rules’ June 2027 commencement as a non-binding conduct-design benchmark.\n\n<b><u>Weekly Trend</u></b>\n\nThis week’s material developments combine near-term supervisory reporting for investment-product sales with prospective transparency reform for corporate and trust structures; the overseas item is a non-binding reference point for advice-service design rather than a Hong Kong rule change.\n\n<b><u>Coverage</u></b>\n\n  • boe-benchmark — skipped (0): Out-of-cadence for weekly mode\n  • scam-fraud-cluster — disabled (0): Disabled after CyberDefender and Scameter access blocks; no current search-fallback items\n  • regulation-asia — disabled (0): Disabled at user request because the news page is subscription-gated\n  • daily-exploratory-search — partial (0): Seven queries succeeded; no admission and one candidate lacked recoverable primary evidence\n  • hkma-circulars — empty (0): Verified RSS; latest entry was outside the weekly window\n  • hkma-guidelines — empty (0): Verified RSS; no weekly-window publication\n  • hkma-spm — empty (0): Verified RSS; no weekly-window publication\n  • hkma-consultations — empty (0): Verified RSS; latest entry was outside the weekly window\n  • hkma-press — empty (0): Verified RSS; in-window releases were routine or already seen\n  • hkma-brdr — ok (1): Verified BRDR and attachment; joint survey is represented by the SFC canonical item\n  • sfc-circulars — ok (1): Verified dynamic listing and circular-search API; joint survey circular collected\n  • sfc-aml-circulars — empty (0): Verified listing; in-window webinar materials were already in the seen ledger\n  • sfc-consultations — empty (0): Verified consultation API; no weekly-window consultation or conclusion\n  • sfc-web — ok (0): Verified regulatory listings; no new material development\n  • pcpd — partial (0): Listings returned JavaScript or access-restricted shells rather than substantive content\n  • hk-enforcement-actions — partial (0): HKMA listing was clear; SFC enforcement listing was non-substantive\n  • global-material-incidents-enforcement — partial (0): OCC index was clear; FCA news access was blocked\n  • mas-regulatory-announcements — partial (0): Browser fallback recovered listings, but SGPC detail routes returned 404\n  • fstb — ok (1): Verified FSTB listings and consultation document; beneficial-ownership consultation collected\n  • legco — empty (0): Browser fallback recovered pages; bill updates were outside banking scope\n  • customs-tdo — partial (0): Two pages were clear; press-release index failed before substantive retrieval\n  • consumer-council — empty (0): Both pages were verified; no in-window English publication\n  • imf-wbg-international-policy — partial (0): IMF returned 403 and World Bank listing was non-substantive\n  • imf-wbg-international-policy-search — partial (0): No configured provider, endpoint or runner-owned result artefact\n  • interpol-financial-cyber — empty (0): Verified listings; in-window general-crime items were unrelated\n  • hkcert — empty (0): Verified listings; in-window notices lacked a material banking-control nexus\n  • sme-schemes — partial (0): HKMC access and TID substantive-content gaps prevented a complete check\n  • gba-official — partial (0): Official listings were checked; material candidate timed out and NFRA shell blocked full verification\n  • gba-mainland-sweep — partial (0): No configured provider, endpoint or runner-owned result artefact\n  • industry-bodies — partial (0): Pages lacked dated in-window banking publications or substantive content\n  • hk-banks-news — empty (0): Verified seven bank listings; in-window releases were not material banking-control developments\n  • lexology — partial (0): Listing lacked exact publisher-controlled dates for apparent leads\n  • lawfirm-big4-pages — partial (0): Most pages lacked eligible dated publications; King &amp; Wood access was blocked\n  • lawfirm-big4-sweep — partial (0): No configured provider, endpoint or runner-owned result artefact\n  • fca-benchmark — ok (1): Verified FCA listing and PS26/27; final policy statement collected",
+  "rendered_sha256": "cad65148d2e36da2764acff07ac06962e6036b9cfc4f466130296ff084968699",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 4 December 2026 (Weekly)"
+}

@@ -1,5 +1,129 @@
 [
   {
+    "authority": "Securities and Futures Commission and Hong Kong Monetary Authority",
+    "authority_label": "supervisory expectation",
+    "bulletin_date": "2026-12-04",
+    "bulletin_path": "bulletins/2026/12/04/weekly/",
+    "deadline": "15 January 2027 (Part A); 19 February 2027 (Parts A and B); 5 March 2027 (Parts A, B and C)",
+    "document_type": "Joint supervisory survey circular",
+    "event_family": "sfc-hkma-joint-product-survey-2026",
+    "id": "item-20261204-sfc-circulars-26ec83",
+    "impact_areas": [
+      "supervisory reporting",
+      "investment-product sales",
+      "suitability and conduct data",
+      "regulatory operations"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-04",
+    "products": [
+      "Investment"
+    ],
+    "publisher": "Securities and Futures Commission",
+    "publisher_id": "securities-and-futures-commission",
+    "publishers": [
+      {
+        "id": "sfc",
+        "name": "Securities and Futures Commission"
+      },
+      {
+        "id": "hkma",
+        "name": "Hong Kong Monetary Authority"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC83",
+    "status": "current",
+    "summary": "The SFC and HKMA launched the annual survey for Type 1 and/or Type 4 licensed corporations and registered institutions selling non-exchange-traded investment products to in-scope clients during 2026. Part A applies to all Reporting Intermediaries, with Parts B and C conditional on sales activity and stated transaction thresholds.",
+    "title": "SFC and HKMA joint product survey 2026",
+    "topics": [
+      "supervisory-reporting",
+      "investment-products",
+      "product-survey"
+    ]
+  },
+  {
+    "authority": "Financial Services and the Treasury Bureau",
+    "authority_label": "open interpretation",
+    "bulletin_date": "2026-12-04",
+    "bulletin_path": "bulletins/2026/12/04/weekly/",
+    "deadline": "29 January 2027 (consultation comments); legislative bill targeted for 2027, with progressive implementation tentatively from around mid-2028",
+    "document_type": "Public consultation",
+    "event_family": "beneficial-ownership-transparency-consultation-2026",
+    "id": "item-20261130-fstb-e473588bb7",
+    "impact_areas": [
+      "AML/CFT",
+      "beneficial-ownership due diligence",
+      "product and client onboarding",
+      "regulatory change management"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-11-30",
+    "products": [
+      "SME onboarding",
+      "Investment"
+    ],
+    "publisher": "Financial Services and the Treasury Bureau",
+    "publisher_id": "financial-services-and-the-treasury-bureau",
+    "publishers": [
+      {
+        "id": "fstb",
+        "name": "Financial Services and the Treasury Bureau"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://www.info.gov.hk/gia/general/202611/30/P2026113000345.htm",
+    "status": "current",
+    "summary": "FSTB is consulting on legislative proposals to extend beneficial-ownership transparency for companies and express trusts, including significant-controllers-register changes and trust record-keeping. The proposals are not current bank obligations; comments close on 29 January 2027.",
+    "title": "Consultation on enhancing beneficial ownership transparency of companies and express trusts",
+    "topics": [
+      "beneficial-ownership",
+      "aml-cft",
+      "company-transparency",
+      "express-trusts"
+    ]
+  },
+  {
+    "authority": "Financial Conduct Authority",
+    "authority_label": "commercial/risk recommendation",
+    "bulletin_date": "2026-12-04",
+    "bulletin_path": "bulletins/2026/12/04/weekly/",
+    "deadline": "2 June 2027 (main UK rules); 2 December 2026 (AIF-manager commission-rebate clarification)",
+    "document_type": "FCA policy statement",
+    "event_family": "fca-pensions-investment-advice-simplification-ps26-27",
+    "id": "item-20261202-fca-benchmark-2c937eb232",
+    "impact_areas": [
+      "investment suitability",
+      "customer conduct",
+      "advice service design",
+      "overseas regulatory benchmark"
+    ],
+    "jurisdiction": "UK",
+    "official_published": "2026-12-02",
+    "products": [
+      "Investment"
+    ],
+    "publisher": "Financial Conduct Authority",
+    "publisher_id": "financial-conduct-authority",
+    "publishers": [
+      {
+        "id": "fca",
+        "name": "Financial Conduct Authority"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://www.fca.org.uk/publications/policy-statements/ps26-27-simplifying-pensions-and-investment-advice-rules",
+    "status": "current",
+    "summary": "The FCA issued final UK COBS 9 and 9A suitability and ongoing-advice changes for limited-scope and tiered ongoing advice. The main changes take effect on 2 June 2027; this is a UK benchmark and does not establish a Hong Kong requirement.",
+    "title": "PS26/27: Simplifying the pensions and investment advice rules",
+    "topics": [
+      "investment-advice",
+      "pensions",
+      "suitability",
+      "overseas-benchmark"
+    ]
+  },
+  {
     "authority": "Securities and Futures Commission",
     "authority_label": "implementation option",
     "bulletin_date": "2026-12-04",
