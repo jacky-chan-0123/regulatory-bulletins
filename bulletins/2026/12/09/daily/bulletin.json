@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "draft_sha256": "17ef4768f5956f31f8a8fc8b464cfb2c074e02b67687ecb5b9e30cadeadf888b",
+  "findings": [
+    {
+      "authority": "Hong Kong Monetary Authority",
+      "authority_label": "supervisory expectation",
+      "bulletin_date": "2026-12-09",
+      "deadline": "No source deadline stated",
+      "document_type": "HKMA circular and revised non-statutory SPM guidance notes",
+      "event_family": "hkma-cr-s-5-rr-1-revisions-2026",
+      "id": "item-20261208-hkma-brdr-d0f574695d",
+      "impact_areas": [
+        "credit-risk management",
+        "customer conduct",
+        "fraud controls",
+        "third-party oversight",
+        "liquidity risk",
+        "reputation-risk governance"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-12-08",
+      "products": [
+        "credit-card",
+        "payment",
+        "lending"
+      ],
+      "publisher": "Hong Kong Monetary Authority",
+      "publisher_id": "hong-kong-monetary-authority",
+      "publishers": [
+        {
+          "id": "hong-kong-monetary-authority",
+          "name": "Hong Kong Monetary Authority"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261106-2-EN",
+      "status": "current",
+      "summary": "HKMA issued CR-S-5 V.2 and RR-1 V.2 on 8 December, replacing V.1 versions. CR-S-5 applies to card issuers and acquirers, while RR-1 applies to all authorised institutions and expects prompt notification of a significant reputation event or crisis. The non-statutory guidance creates supervisory expectations; no source deadline is stated.",
+      "title": "Revised Supervisory Policy Manual Modules CR-S-5 on Credit Card Business and RR-1 on Reputation Risk Management",
+      "topics": [
+        "credit-card-business",
+        "reputation-risk-management",
+        "supervisory-policy-manual"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261208-hkma-brdr-d0f574695d"
+  ],
+  "mode": "daily",
+  "path": "bulletins/2026/12/09/daily/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 9 December 2026 (Daily)</u></b>\n\n<b><u>Executive Summary</u></b>\n  • 🟡 HKMA has issued revised CR-S-5 and RR-1 guidance, replacing the prior versions and signalling a supervisory review point for card/payment and reputation-risk controls.\n  • Card issuers and acquirers should assess applicability and evidence across fraud, liquidity, complaints and provider controls; no source deadline is stated.\n\n<b><u>Hong Kong</u></b>\n\n\n<b>🟡 Revised SPM Modules CR-S-5 and RR-1 🇭🇰</b>\n<b>Item ID:</b> item-20261208-hkma-brdr-d0f574695d\n<b>⏰ Deadline:</b> No source deadline stated\n<b>Products:</b> Credit cards, Merchant acquiring, Payments\n\nHKMA issued CR-S-5 V.2 and RR-1 V.2 on 8 December, replacing their V.1 versions. CR-S-5 applies to card issuers and acquirers, including controlled affiliates, and covers card credit, operational, liquidity, legal and reputation risk. RR-1 applies to all authorised institutions and expects prompt notification of a significant reputation event or crisis; HKMA says its updates are limited to references, terminology and drafting. These are non-statutory supervisory expectations, not legislation, and the circular does not identify provision-level CR-S-5 changes. Relevant businesses should assess applicability and retain evidence for fraud, liquidity, complaints and provider controls.\n\nSource: <a href=\"https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261106-2-EN\">Revised Supervisory Policy Manual (SPM) Modules CR-S-5 on “Credit Card Business” and RR-1 on “Reputation Risk Management”</a>\n\n<b><u>Mainland/GBA</u></b>\n\nNo current-run items.\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\nNo current-run items.\n\n<b><u>Watch List</u></b>\n\n  • Monitor any HKMA clarification of provision-level CR-S-5 changes; the circular does not identify them.\n\n<b><u>Coverage</u></b>\n\n  • customs-tdo — skipped (0): Out of cadence for daily mode.\n  • consumer-council — skipped (0): Out of cadence for daily mode.\n  • imf-wbg-international-policy — skipped (0): Out of cadence for daily mode.\n  • imf-wbg-international-policy-search — skipped (0): Out of cadence for daily mode.\n  • interpol-financial-cyber — skipped (0): Out of cadence for daily mode.\n  • hkcert — skipped (0): Out of cadence for daily mode.\n  • sme-schemes — skipped (0): Out of cadence for daily mode.\n  • gba-official — skipped (0): Out of cadence for daily mode.\n  • gba-mainland-sweep — skipped (0): Out of cadence for daily mode.\n  • industry-bodies — skipped (0): Out of cadence for daily mode.\n  • lawfirm-big4-pages — skipped (0): Out of cadence for daily mode.\n  • lawfirm-big4-sweep — skipped (0): Out of cadence for daily mode.\n  • fca-benchmark — skipped (0): Out of cadence for daily mode.\n  • boe-benchmark — skipped (0): Out of cadence for daily mode.\n  • scam-fraud-cluster — disabled (0): Disabled because configured sources remain Cloudflare-blocked and search found no current items.\n  • regulation-asia — disabled (0): Disabled at user request because extraction is subscription-gated and recent results were out of scope.\n  • daily-exploratory-search — empty (0): All 7 persisted Tavily queries completed; no admissible in-window canonical item.\n  • hkma-circulars — empty (0): Verified-TLS RSS feed had no official publication dated 2026-12-08.\n  • hkma-guidelines — empty (0): Verified-TLS RSS feed had no official publication dated 2026-12-08.\n  • hkma-spm — empty (0): Verified-TLS RSS feed had no official publication dated 2026-12-08.\n  • hkma-consultations — empty (0): Verified-TLS RSS feed had no official publication dated 2026-12-08.\n  • hkma-press — ok (1): Verified-TLS RSS yielded one canonical 2026-12-08 release; its source chain was inspected.\n  • hkma-brdr — ok (1): Verified-TLS BRDR listing identified the revised CR-S-5 and RR-1 modules; the six-node source chain was reviewed.\n  • sfc-circulars — empty (0): Substantive verified-TLS SFC circular API had no official publication dated 2026-12-08.\n  • sfc-aml-circulars — empty (0): Substantive verified-TLS SFC AML circular API had no official publication dated 2026-12-08.\n  • sfc-consultations — empty (0): Verified-TLS SFC consultation API had no record published on 2026-12-08.\n  • sfc-web — ok (0): The one 8 December release had no credible bank/control nexus; no eligible item.\n  • pcpd — partial (0): Listings returned JavaScript shells and the verified rendered-browser fallback returned HTTP 567 restrictions.\n  • hk-enforcement-actions — partial (0): HKMA index was current but SFC enforcement URL supplied no substantive dated records.\n  • global-material-incidents-enforcement — partial (0): FCA news returned HTTP 403; OCC index had no qualifying 2026-12-08 action.\n  • mas-regulatory-announcements — partial (0): MAS fallback supplied navigation/header shells, leaving the inventory incomplete.\n  • fstb — empty (0): Verified-TLS official listings had no publication dated 2026-12-08.\n  • legco — empty (0): Verified rendered register had no 2026-12-08 financial-services paper, agenda or minute.\n  • hk-banks-news — partial (0): Hang Seng newsroom/XML sub-sources were unresolved despite other verified listings.\n  • lexology — partial (0): Three material candidates were inaccessible, so exact publication dates and primary evidence could not be established.",
+  "rendered_sha256": "bb26af5ee425a4a0bf48c8f71152634b2813f611a96cb49d1529b05cd7072762",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 9 December 2026 (Daily)"
+}

@@ -1,5 +1,48 @@
 [
   {
+    "authority": "Hong Kong Monetary Authority",
+    "authority_label": "supervisory expectation",
+    "bulletin_date": "2026-12-09",
+    "bulletin_path": "bulletins/2026/12/09/daily/",
+    "deadline": "No source deadline stated",
+    "document_type": "HKMA circular and revised non-statutory SPM guidance notes",
+    "event_family": "hkma-cr-s-5-rr-1-revisions-2026",
+    "id": "item-20261208-hkma-brdr-d0f574695d",
+    "impact_areas": [
+      "credit-risk management",
+      "customer conduct",
+      "fraud controls",
+      "third-party oversight",
+      "liquidity risk",
+      "reputation-risk governance"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-08",
+    "products": [
+      "credit-card",
+      "payment",
+      "lending"
+    ],
+    "publisher": "Hong Kong Monetary Authority",
+    "publisher_id": "hong-kong-monetary-authority",
+    "publishers": [
+      {
+        "id": "hkma",
+        "name": "Hong Kong Monetary Authority"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261106-2-EN",
+    "status": "current",
+    "summary": "HKMA issued CR-S-5 V.2 and RR-1 V.2 on 8 December, replacing V.1 versions. CR-S-5 applies to card issuers and acquirers, while RR-1 applies to all authorised institutions and expects prompt notification of a significant reputation event or crisis. The non-statutory guidance creates supervisory expectations; no source deadline is stated.",
+    "title": "Revised Supervisory Policy Manual Modules CR-S-5 on Credit Card Business and RR-1 on Reputation Risk Management",
+    "topics": [
+      "credit-card-business",
+      "reputation-risk-management",
+      "supervisory-policy-manual"
+    ]
+  },
+  {
     "authority": "Securities and Futures Commission and Hong Kong Monetary Authority",
     "authority_label": "supervisory expectation",
     "bulletin_date": "2026-12-04",

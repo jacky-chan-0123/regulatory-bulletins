@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-09",
+    "draft_sha256": "17ef4768f5956f31f8a8fc8b464cfb2c074e02b67687ecb5b9e30cadeadf888b",
+    "item_ids": [
+      "item-20261208-hkma-brdr-d0f574695d"
+    ],
+    "mode": "daily",
+    "path": "bulletins/2026/12/09/daily/",
+    "rendered_sha256": "bb26af5ee425a4a0bf48c8f71152634b2813f611a96cb49d1529b05cd7072762",
+    "schema_version": 2,
+    "title": "Regulatory Bulletin — 9 December 2026 (Daily)"
+  },
+  {
     "date": "2026-12-04",
     "draft_sha256": "179264bd76924aef1bcee7246a2616ee148a07b7a17780c6f420704d12a19f20",
     "item_ids": [
