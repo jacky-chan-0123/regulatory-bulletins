@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-10",
+    "draft_sha256": "43513b6f78013c8b58b512775a3b3965c84f39f8fe8cc9490fb0ded6028b2f26",
+    "item_ids": [
+      "item-20261209-fstb-006c728a0f"
+    ],
+    "mode": "daily",
+    "path": "bulletins/2026/12/10/daily/",
+    "rendered_sha256": "6a13a0bd7f543723f7f53f527c3fcf8ed8686d048f44c97e7efe1ff1a0c8846c",
+    "schema_version": 2,
+    "title": "Regulatory Bulletin — 10 December 2026 (Daily)"
+  },
+  {
     "date": "2026-12-09",
     "draft_sha256": "17ef4768f5956f31f8a8fc8b464cfb2c074e02b67687ecb5b9e30cadeadf888b",
     "item_ids": [

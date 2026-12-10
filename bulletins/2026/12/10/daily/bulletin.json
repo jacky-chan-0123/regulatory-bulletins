@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-10",
+  "draft_sha256": "43513b6f78013c8b58b512775a3b3965c84f39f8fe8cc9490fb0ded6028b2f26",
+  "findings": [
+    {
+      "authority": "Financial Services and the Treasury Bureau",
+      "authority_label": "required",
+      "bulletin_date": "2026-12-10",
+      "deadline": "Effective from year of assessment 2025/26",
+      "document_type": "Government announcement of enacted legislation",
+      "event_family": "preferential-tax-regimes-funds-fihvs-carried-interest-2026",
+      "id": "item-20261209-fstb-006c728a0f",
+      "impact_areas": [
+        "tax",
+        "regulatory reporting",
+        "economic substance",
+        "investment-product governance"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-12-09",
+      "products": [
+        "Investment management",
+        "Funds",
+        "Family offices"
+      ],
+      "publisher": "Government of the Hong Kong Special Administrative Region",
+      "publisher_id": "hong-kong-government",
+      "publishers": [
+        {
+          "id": "hong-kong-government",
+          "name": "Government of the Hong Kong Special Administrative Region"
+        }
+      ],
+      "source_role": "government_or_court",
+      "source_url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
+      "status": "current",
+      "summary": "Hong Kong announced passage of the Amendment Ordinance, effective from year of assessment 2025/26. It expands fund and qualifying-investment definitions, changes specified special-purpose entity and carried-interest treatment, and introduces tax-reporting and economic-substance requirements under the unified fund regime; Inland Revenue Department guidance is to follow.",
+      "title": "Government welcomes passage of Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026",
+      "topics": [
+        "tax-regimes",
+        "funds",
+        "family-offices",
+        "carried-interest",
+        "economic-substance"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261209-fstb-006c728a0f"
+  ],
+  "mode": "daily",
+  "path": "bulletins/2026/12/10/daily/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 10 December 2026 (Daily)</u></b>\n\n<b><u>Executive Summary</u></b>\n\n  • 🟡 Hong Kong enacted changes to preferential tax regimes for funds, family-owned investment holding vehicles and carried interest, effective from year of assessment 2025/26; in-scope investment-management structures may need tax-reporting and economic-substance implementation planning.\n\n<b><u>Hong Kong</u></b>\n\n\n<b>🟡 Government welcomes passage of Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026 🇭🇰</b>\n<b>Item ID:</b> item-20261209-fstb-006c728a0f\n<b>⏰ Deadline:</b> Effective from year of assessment 2025/26\n<b>Products:</b> Investment management, Funds, Family offices\n\nThe HKSAR Government announced that the Legislative Council passed the Amendment Ordinance on 9 December, with the measures effective from year of assessment 2025/26. The changes expand the definitions of “fund” and qualifying investments, remove the 5 per cent incidental-transactions threshold, relax tax-exemption treatment for specified special-purpose entities, and revise the carried-interest regime. The unified fund regime will introduce a tax-reporting mechanism and economic-substance requirements; this may affect eligible fund, family-office and carried-interest structures, while implementation details await Inland Revenue Department guidance.\n\nSource: <a href=\"https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm\">Government welcomes passage of Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026</a>\n\n<b><u>Mainland/GBA</u></b>\n\nNo qualifying developments in this run.\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\n<b><u>Watch List</u></b>\n\n  • Inland Revenue Department administrative guidance on implementation arrangements and details for the amended tax regimes.\n\n<b><u>Coverage</u></b>\n\n  • customs-tdo — skipped (0): out-of-cadence for daily mode\n  • consumer-council — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy-search — skipped (0): out-of-cadence for daily mode\n  • interpol-financial-cyber — skipped (0): out-of-cadence for daily mode\n  • hkcert — skipped (0): out-of-cadence for daily mode\n  • sme-schemes — skipped (0): out-of-cadence for daily mode\n  • gba-official — skipped (0): out-of-cadence for daily mode\n  • gba-mainland-sweep — skipped (0): out-of-cadence for daily mode\n  • industry-bodies — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-pages — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-sweep — skipped (0): out-of-cadence for daily mode\n  • fca-benchmark — skipped (0): out-of-cadence for daily mode\n  • boe-benchmark — skipped (0): out-of-cadence for daily mode\n  • scam-fraud-cluster — disabled (0): disabled; configured sites remain blocked and fallback found no current items\n  • regulation-asia — disabled (0): disabled at user request because extraction is unreliable\n  • daily-exploratory-search — partial (0): 35 Tavily leads reviewed; a SEC candidate lacked resolved canonical evidence\n  • hkma-circulars — empty (0): verified RSS contained no 2026-12-09 publication\n  • hkma-guidelines — empty (0): verified RSS contained no 2026-12-09 publication\n  • hkma-spm — empty (0): verified RSS contained no 2026-12-09 publication\n  • hkma-consultations — empty (0): verified RSS contained no 2026-12-09 publication\n  • hkma-press — ok (2): verified RSS yielded two 2026-12-09 press releases and complete source chains\n  • hkma-brdr — empty (0): verified listing had no 2026-12-09 document\n  • sfc-circulars — empty (0): verified circular search had no 2026-12-09 publication\n  • sfc-aml-circulars — empty (0): verified AML circular listings had no 2026-12-09 publication\n  • sfc-consultations — empty (0): verified search had no consultation or conclusion dated 2026-12-09\n  • sfc-web — empty (0): the one 2026-12-09 item had no material banking-control nexus\n  • pcpd — partial (0): configured listings returned JavaScript challenge shells and browser fallback was unavailable\n  • hk-enforcement-actions — partial (0): configured SFC listing returned a JavaScript-only shell\n  • global-material-incidents-enforcement — empty (0): FCA and OCC sources had no qualifying 2026-12-09 action\n  • mas-regulatory-announcements — partial (0): dated listing records could not be fully verified\n  • fstb — ok (1): verified government announcement records passage of the preferential-tax-regimes Ordinance\n  • legco — partial (0): configured URLs failed TLS verification and browser fallback was unavailable\n  • hk-banks-news — empty (0): seven verified official bank listings exposed no 2026-12-09 publication\n  • lexology — partial (0): article pages returned HTTP 403 or a Cloudflare challenge, preventing publisher-date and evidence verification",
+  "rendered_sha256": "6a13a0bd7f543723f7f53f527c3fcf8ed8686d048f44c97e7efe1ff1a0c8846c",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 10 December 2026 (Daily)"
+}

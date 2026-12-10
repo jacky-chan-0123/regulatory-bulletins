@@ -1,5 +1,48 @@
 [
   {
+    "authority": "Financial Services and the Treasury Bureau",
+    "authority_label": "required",
+    "bulletin_date": "2026-12-10",
+    "bulletin_path": "bulletins/2026/12/10/daily/",
+    "deadline": "Effective from year of assessment 2025/26",
+    "document_type": "Government announcement of enacted legislation",
+    "event_family": "preferential-tax-regimes-funds-fihvs-carried-interest-2026",
+    "id": "item-20261209-fstb-006c728a0f",
+    "impact_areas": [
+      "tax",
+      "regulatory reporting",
+      "economic substance",
+      "investment-product governance"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-09",
+    "products": [
+      "Investment management",
+      "Funds",
+      "Family offices"
+    ],
+    "publisher": "Government of the Hong Kong Special Administrative Region",
+    "publisher_id": "hong-kong-government",
+    "publishers": [
+      {
+        "id": "hong-kong-government",
+        "name": "Government of the Hong Kong Special Administrative Region"
+      }
+    ],
+    "source_role": "government_or_court",
+    "source_url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900346.htm",
+    "status": "current",
+    "summary": "Hong Kong announced passage of the Amendment Ordinance, effective from year of assessment 2025/26. It expands fund and qualifying-investment definitions, changes specified special-purpose entity and carried-interest treatment, and introduces tax-reporting and economic-substance requirements under the unified fund regime; Inland Revenue Department guidance is to follow.",
+    "title": "Government welcomes passage of Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026",
+    "topics": [
+      "tax-regimes",
+      "funds",
+      "family-offices",
+      "carried-interest",
+      "economic-substance"
+    ]
+  },
+  {
     "authority": "Hong Kong Monetary Authority",
     "authority_label": "supervisory expectation",
     "bulletin_date": "2026-12-09",
