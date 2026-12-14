@@ -1,5 +1,84 @@
 [
   {
+    "authority": "Securities and Futures Commission",
+    "authority_label": "supervisory expectation",
+    "bulletin_date": "2026-12-14",
+    "bulletin_path": "bulletins/2026/12/14/daily/",
+    "deadline": "No source deadline stated",
+    "document_type": "circular",
+    "event_family": "hkex-access-management-portal-migration-2027",
+    "id": "item-20261211-sfc-circulars-26ec84",
+    "impact_areas": [
+      "regulatory reporting operations",
+      "identity and access management",
+      "market-infrastructure change"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-11",
+    "primary_url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/ce_SEHK_DCS_013_2026.pdf",
+    "products": [
+      "investment"
+    ],
+    "publisher": "Securities and Futures Commission",
+    "publisher_id": "securities-and-futures-commission",
+    "publishers": [
+      {
+        "id": "sfc",
+        "name": "Securities and Futures Commission"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/doc?refNo=26EC84",
+    "status": "current",
+    "summary": "The SFC drew intermediaries’ attention to HKEX’s planned mid-2027 Access Management Portal migration, including ECP used for applicable HKIDR-S and HKIDR-DM reporting. HKEX targets phased transitions and will issue detailed timelines, technical arrangements and required user actions separately.",
+    "title": "Infrastructure migration of HKEX Access Management Portal for ECP",
+    "topics": [
+      "ecp",
+      "hkidr",
+      "access-management",
+      "regulatory-reporting"
+    ]
+  },
+  {
+    "authority": "Hong Kong Exchanges and Clearing Limited",
+    "authority_label": "open interpretation",
+    "bulletin_date": "2026-12-14",
+    "bulletin_path": "bulletins/2026/12/14/daily/",
+    "deadline": "12 February 2027 (consultation close)",
+    "document_type": "consultation",
+    "event_family": "hkex-gem-main-board-rtm-consultation-2026",
+    "id": "item-20261211-daily-exploratory-search-b8ada8bb66",
+    "impact_areas": [
+      "securities-market product governance",
+      "brokerage and client-access arrangements",
+      "market-infrastructure change monitoring"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-11",
+    "products": [
+      "investment"
+    ],
+    "publisher": "Hong Kong Exchanges and Clearing Limited",
+    "publisher_id": "hong-kong-exchanges-and-clearing",
+    "publishers": [
+      {
+        "id": "hong-kong-exchanges-and-clearing-limited",
+        "name": "Hong Kong Exchanges and Clearing Limited"
+      }
+    ],
+    "source_role": "official_entity",
+    "source_url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en",
+    "status": "current",
+    "summary": "HKEX is consulting on proposed GEM integration into the Main Board, a proposed SME listing chapter and a restricted trading mechanism for specified suspended securities. The consultation closes on 12 February 2027; no final rules, commencement date or transition timetable have been set.",
+    "title": "Exchange Publishes Consultation Paper on GEM Integration into Main Board and Restricted Trading Mechanism",
+    "topics": [
+      "gem",
+      "main-board",
+      "listing-rules",
+      "restricted-trading"
+    ]
+  },
+  {
     "authority": "Financial Services and the Treasury Bureau",
     "authority_label": "required",
     "bulletin_date": "2026-12-10",
