@@ -1,5 +1,51 @@
 [
   {
+    "authority": "Hong Kong Monetary Authority",
+    "authority_label": "commercial/risk recommendation",
+    "bulletin_date": "2026-12-16",
+    "bulletin_path": "bulletins/2026/12/16/daily/",
+    "deadline": "No source deadline stated",
+    "document_type": "HKMA and ICC joint press release",
+    "event_family": "ICC Global Trade Finance Hub in Hong Kong",
+    "id": "item-20261215-hkma-press-554cb8d1a9",
+    "impact_areas": [
+      "Trade finance",
+      "Standards interoperability",
+      "Product strategy"
+    ],
+    "jurisdiction": "HK",
+    "official_published": "2026-12-15",
+    "products": [
+      "Trade finance",
+      "Digital trade",
+      "Cross-border trade"
+    ],
+    "publisher": "Hong Kong Monetary Authority",
+    "publisher_id": "hong-kong-monetary-authority",
+    "publishers": [
+      {
+        "id": "hkma",
+        "name": "Hong Kong Monetary Authority"
+      },
+      {
+        "id": "international-chamber-of-commerce",
+        "name": "International Chamber of Commerce"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-3/",
+    "status": "current",
+    "summary": "HKMA and ICC announced an agreement establishing an ICC Global Trade Finance Hub in Hong Kong to support trade-finance rules and standards, digitalisation, research, capacity building and interoperability. The joint announcement states no implementation, compliance or reporting deadline.",
+    "title": "HKMA and ICC sign agreement to establish global trade finance hub in Hong Kong",
+    "topics": [
+      "trade-finance",
+      "trade-finance-standards",
+      "digitalisation",
+      "interoperability",
+      "tokenisation"
+    ]
+  },
+  {
     "authority": "Securities and Futures Commission",
     "authority_label": "supervisory expectation",
     "bulletin_date": "2026-12-14",

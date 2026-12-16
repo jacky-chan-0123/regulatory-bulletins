@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "draft_sha256": "0cc9fca98bb73dba632dc22b3772eaefbc44f9a683c390725a723cab84a21650",
+  "findings": [
+    {
+      "authority": "Hong Kong Monetary Authority",
+      "authority_label": "commercial/risk recommendation",
+      "bulletin_date": "2026-12-16",
+      "deadline": "No source deadline stated",
+      "document_type": "HKMA and ICC joint press release",
+      "event_family": "ICC Global Trade Finance Hub in Hong Kong",
+      "id": "item-20261215-hkma-press-554cb8d1a9",
+      "impact_areas": [
+        "Trade finance",
+        "Standards interoperability",
+        "Product strategy"
+      ],
+      "jurisdiction": "HK",
+      "official_published": "2026-12-15",
+      "products": [
+        "Trade finance",
+        "Digital trade",
+        "Cross-border trade"
+      ],
+      "publisher": "Hong Kong Monetary Authority",
+      "publisher_id": "hong-kong-monetary-authority",
+      "publishers": [
+        {
+          "id": "hong-kong-monetary-authority",
+          "name": "Hong Kong Monetary Authority"
+        },
+        {
+          "id": "international-chamber-of-commerce",
+          "name": "International Chamber of Commerce"
+        }
+      ],
+      "source_role": "primary_authority",
+      "source_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-3/",
+      "status": "current",
+      "summary": "HKMA and ICC announced an agreement establishing an ICC Global Trade Finance Hub in Hong Kong to support trade-finance rules and standards, digitalisation, research, capacity building and interoperability. The joint announcement states no implementation, compliance or reporting deadline.",
+      "title": "HKMA and ICC sign agreement to establish global trade finance hub in Hong Kong",
+      "topics": [
+        "trade-finance",
+        "trade-finance-standards",
+        "digitalisation",
+        "interoperability",
+        "tokenisation"
+      ]
+    }
+  ],
+  "item_ids": [
+    "item-20261215-hkma-press-554cb8d1a9"
+  ],
+  "mode": "daily",
+  "path": "bulletins/2026/12/16/daily/",
+  "rendered_html": "<b><u>📔 Regulatory Bulletin — 16 December 2026 (Daily)</u></b>\n\n<b><u>Executive Summary</u></b>\n\n  • 🟡 HKMA and the International Chamber of Commerce have established an ICC Global Trade Finance Hub in Hong Kong, signalling a channel for trade-finance standards, digitalisation and interoperability initiatives; no new compliance obligation or implementation deadline is stated.\n\n<b><u>Hong Kong</u></b>\n\n\n<b>🟡 HKMA and ICC sign agreement to establish global trade finance hub in Hong Kong 🇭🇰</b>\n<b>Item ID:</b> item-20261215-hkma-press-554cb8d1a9\n<b>⏰ Deadline:</b> No source deadline stated\n<b>Products:</b> Trade finance, Digital trade, Cross-border trade\n\nThe Hong Kong Monetary Authority (HKMA) and the International Chamber of Commerce (ICC) announced a bilateral agreement establishing an ICC Global Trade Finance Hub in Hong Kong. The parties say the hub will support development and administration of trade-finance rules and standards, engagement with financial institutions and technology providers, and trade-finance digitalisation. They also plan work on adoption of relevant ICC rules and standards, research, capacity building, interoperability, tokenisation and digital money; a Future of Global Trade Summit is planned for Hong Kong in 2027. This is a collaboration announcement rather than a new requirement: the source identifies no in-scope entities, prescribed control, implementation date or reporting deadline.\n\nSource: <a href=\"https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261215-3/\">HKMA and ICC sign agreement to establish global trade finance hub in Hong Kong</a>\n\n<b><u>SG/UK/GLOBAL Benchmark</u></b>\n\n<i>Comparable overseas developments and commercial/control benchmarks. They do not establish Hong Kong requirements.</i>\n\n<b><u>Watch List</u></b>\n\n  • Monitor subsequent HKMA or ICC publications for any specified standards, scope, transition arrangements or implementation expectations.\n\n<b><u>Coverage</u></b>\n\n  • customs-tdo — skipped (0): out-of-cadence for daily mode\n  • consumer-council — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy — skipped (0): out-of-cadence for daily mode\n  • imf-wbg-international-policy-search — skipped (0): out-of-cadence for daily mode\n  • interpol-financial-cyber — skipped (0): out-of-cadence for daily mode\n  • hkcert — skipped (0): out-of-cadence for daily mode\n  • sme-schemes — skipped (0): out-of-cadence for daily mode\n  • gba-official — skipped (0): out-of-cadence for daily mode\n  • gba-mainland-sweep — skipped (0): out-of-cadence for daily mode\n  • industry-bodies — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-pages — skipped (0): out-of-cadence for daily mode\n  • lawfirm-big4-sweep — skipped (0): out-of-cadence for daily mode\n  • fca-benchmark — skipped (0): out-of-cadence for daily mode\n  • boe-benchmark — skipped (0): out-of-cadence for daily mode\n  • scam-fraud-cluster — disabled (0): disabled; configured sources remain Cloudflare-blocked and search found no current items\n  • regulation-asia — disabled (0): disabled at user request; subscription-gated latest-news page made extraction unreliable\n  • daily-exploratory-search — empty (0): all seven Tavily queries succeeded; no admissible in-window canonical item\n  • hkma-circulars — empty (0): verified RSS feed; no 2026-12-15 publication\n  • hkma-guidelines — empty (0): verified RSS feed; no 2026-12-15 publication\n  • hkma-spm — empty (0): verified RSS feed; no 2026-12-15 publication\n  • hkma-consultations — empty (0): verified RSS feed; no 2026-12-15 publication\n  • hkma-press — ok (3): verified 2026-12-15 press releases; complete source chains inspected\n  • hkma-brdr — empty (0): verified listing; no 2026-12-15 document\n  • sfc-circulars — partial (0): 26EC86 was identified but its canonical page was a JavaScript shell with no usable source text\n  • sfc-aml-circulars — empty (0): verified current API results; no AML circular dated 2026-12-15\n  • sfc-consultations — empty (0): verified current API results; no consultation publication dated 2026-12-15\n  • sfc-web — partial (0): configured e-Distribution, product-authorisation and suitability listings were JavaScript shells\n  • pcpd — partial (0): configured pages returned challenge shells and browser fallback recovered no substantive content\n  • hk-enforcement-actions — partial (0): HKMA register had no 2026-12-15 action; SFC listing was a JavaScript shell\n  • global-material-incidents-enforcement — empty (0): FCA and OCC listings verified; no qualifying global material item\n  • mas-regulatory-announcements — empty (0): MAS listings verified; Chan case had no qualifying bank-control lesson\n  • fstb — empty (0): verified listings had no 2026-12-15 publication\n  • legco — partial (0): certificate validation failed and browser fallback recovered no deterministic evidence\n  • hk-banks-news — empty (0): configured bank listings verified; no material incident, loss, remediation or product/control disclosure\n  • lexology — partial (0): candidate detail pages were blocked, so publisher dates and canonical evidence could not be established",
+  "rendered_sha256": "fe0d93ffdcb191f7fdf542cac38479377e0c087c46e48b720522943161be0d76",
+  "schema_version": 2,
+  "title": "Regulatory Bulletin — 16 December 2026 (Daily)"
+}
