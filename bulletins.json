@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-18",
+    "draft_sha256": "e827fab82b7aed9baf04290326383e108fdd0987f59f45001ce7761063325703",
+    "item_ids": [
+      "item-20261218-hkma-press-e57cb52bc4"
+    ],
+    "mode": "weekly",
+    "path": "bulletins/2026/12/18/weekly/",
+    "rendered_sha256": "ead588952a191d3c7e3cfce767c57f7405963741e2213b1eca4dd2abda061561",
+    "schema_version": 2,
+    "title": "Regulatory Bulletin — 18 December 2026 (Weekly)"
+  },
+  {
     "date": "2026-12-16",
     "draft_sha256": "0cc9fca98bb73dba632dc22b3772eaefbc44f9a683c390725a723cab84a21650",
     "item_ids": [

@@ -1,5 +1,42 @@
 [
   {
+    "authority": "Hong Kong Government legislation, reported by the Hong Kong Monetary Authority",
+    "authority_label": "required",
+    "bulletin_date": "2026-12-18",
+    "bulletin_path": "bulletins/2026/12/18/weekly/",
+    "deadline": "From the 2025/26 year of assessment",
+    "document_type": "HKMA press release reporting gazetted legislation",
+    "id": "item-20261218-hkma-press-e57cb52bc4",
+    "impact_areas": [
+      "tax administration",
+      "fund operations",
+      "product governance"
+    ],
+    "jurisdiction": "Hong Kong",
+    "official_published": "2026-12-18",
+    "products": [
+      "Investment"
+    ],
+    "publisher": "Hong Kong Monetary Authority",
+    "publisher_id": "hong-kong-monetary-authority",
+    "publishers": [
+      {
+        "id": "hkma",
+        "name": "Hong Kong Monetary Authority"
+      }
+    ],
+    "source_role": "primary_authority",
+    "source_url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261218-3/",
+    "status": "current",
+    "summary": "The Government published in the Gazette the Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Ordinance 2026. HKMA says the Ordinance removes its fund-certification application for funds under Schedule 16D in relation to carried-interest tax concessions from the 2025/26 year of assessment.",
+    "title": "Removal of HKMA’s certification requirement for funds under carried interest tax concession",
+    "topics": [
+      "carried-interest",
+      "fund-tax",
+      "tax-administration"
+    ]
+  },
+  {
     "authority": "Hong Kong Monetary Authority",
     "authority_label": "commercial/risk recommendation",
     "bulletin_date": "2026-12-16",
